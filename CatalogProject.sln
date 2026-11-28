@@ -27,6 +27,9 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "k8s", "k8s", "{46A2D61A-1DC
 	EndProjectSection
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "deployments", "deployments", "{EAA8A1BA-08FE-4C03-A252-B84F641F2463}"
+	ProjectSection(SolutionItems) = preProject
+		k8s\deployments\loadtest-cronjob-deployment.yaml = k8s\deployments\loadtest-cronjob-deployment.yaml
+	EndProjectSection
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "rolling", "rolling", "{96A1A0E7-FC43-4058-BCBF-9210A6DE2C9C}"
 	ProjectSection(SolutionItems) = preProject

@@ -1,0 +1,25 @@
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: loadtest-deployment
+spec:
+  schedule: "* * * * *" #	Run every minute
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          containers:
+            - name: loadtest-deployment
+              image: busybox:latest
+              imagePullPolicy: IfNotPresent
+              command:
+                - /bin/sh
+                - -c
+                - |
+                  echo "=== Начинаем генерировать 100 запросов ===";
+                  for i in $(seq 1 100); do
+                    wget -q -O /dev/null http://envoy-default-eg-e41e7b31.envoy-gateway-system.svc.cluster.local/api/books;
+                    echo "Успешный GET /api/books ($i/40)";
+                  done;
+                  echo "=== Конец генерации трафика ===";
+          restartPolicy: OnFailure
