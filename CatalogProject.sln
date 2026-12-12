@@ -13,7 +13,6 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "k8s", "k8s", "{46A2D61A-1DC
 	ProjectSection(SolutionItems) = preProject
 		k8s\backend.yaml = k8s\backend.yaml
 		k8s\catalogbackend-config.yaml = k8s\catalogbackend-config.yaml
-		k8s\commands.txt = k8s\commands.txt
 		k8s\frontend.yaml = k8s\frontend.yaml
 		k8s\migrate.sql = k8s\migrate.sql
 		k8s\migrator-job.yaml = k8s\migrator-job.yaml
@@ -22,6 +21,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "k8s", "k8s", "{46A2D61A-1DC
 		k8s\loadtest-cronjob.yaml = k8s\loadtest-cronjob.yaml
 		k8s\vmalert-values.yaml = k8s\vmalert-values.yaml
 		k8s\grafana-values.yaml = k8s\grafana-values.yaml
+		k8s\commands.txt = k8s\commands.txt
 	EndProjectSection
 EndProject
 Global
